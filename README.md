@@ -260,6 +260,9 @@ Discover public accounts and investigate username references across platforms.
 | WhatsMyName | Community-maintained username-detection data and web interface; useful as a cross-check for other username tools. | Web | Free | [Website](https://whatsmyname.app/) |
 | Social Analyzer | Analyze and find a person's profile across many social media and websites, with detection scoring. | Tool | Free | [GitHub](https://github.com/qeeqbox/social-analyzer) |
 | Namechk | Check username and domain availability across many services. | Web | Free | [Website](https://namechk.com/) |
+| UserSearch | Research usernames, email addresses and phone numbers across public and premium data in one platform. | Web | Freemium | [Website](https://usersearch.com/) |
+
+UserSearch: some username searches need no account; full platform access requires an account, and premium data is paid.
 
 [Back to contents](#contents)
 
